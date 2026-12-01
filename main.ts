@@ -5,7 +5,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const ENTRY = "Good news: I found the bug. Bad news: I introduced it, at 4:58pm, on a Friday. The fix is scheduled for Monday. So is my apology."; // 129 chars — gate is 1–160.
+const ENTRY = "Good news: I found the bug. Bad news: I introduced it, at 4:58pm on a Friday. The fix is scheduled for Monday, pending my courage. So is my apology."; // 148 chars — gate is 1–160.
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
